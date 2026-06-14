@@ -81,7 +81,6 @@ PRODUCT_PACKAGES := \
     libfimg \
     libgpsd-compat \
     libnetcmdiface \
-    libsamsung_symbols \
     libsecion \
     libshim_wvm \
     libstlport \
@@ -114,7 +113,6 @@ PRODUCT_PACKAGES += \
 # Filesystem management tools
 PRODUCT_PACKAGES += \
     make_ext4fs \
-    setup_fs
 
 # F2FS filesystem
 PRODUCT_PACKAGES += \
@@ -124,7 +122,7 @@ PRODUCT_PACKAGES += \
     f2fstat
 
 PRODUCT_PROPERTY_OVERRIDES += \
-    ro.cm.hardware.cabc=/sys/class/mdnie/mdnie/cabc
+    ro.cm.lineage.hardware.cabc=/sys/class/mdnie/mdnie/cabc
 
 # ART
 PRODUCT_PROPERTY_OVERRIDES += \

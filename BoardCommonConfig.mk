@@ -120,8 +120,8 @@ BOARD_USES_PROPRIETARY_LIBFIMC := true
 BOARD_CAMERA_MSG_MGMT := true
 
 # Hardware tunables
-BOARD_HARDWARE_CLASS := hardware/samsung/cmhw \
-    device/samsung/lt01-common/cmhw
+BOARD_HARDWARE_CLASS := hardware/samsung/lineagehw \
+    device/samsung/lt01-common/lineagehw
 
 # Graphics
 TARGET_REQUIRES_SYNCHRONOUS_SETSURFACE := true
@@ -206,13 +206,6 @@ BOARD_EXYNOS4X12_TABLET_HAS_LED_BUTTONS := true
 
 # Skip droiddoc build to save build time
 BOARD_SKIP_ANDROID_DOC_BUILD := true
-
-# Selinux
-ifeq ($(TARGET_DEVICE),lt01lte)
-BOARD_SEPOLICY_DIRS += device/samsung/lt01lte/sepolicy
-else
-BOARD_SEPOLICY_DIRS += device/samsung/lt01-common/sepolicy
-endif
 
 # Charging mode
 BOARD_CHARGING_CMDLINE_NAME := lpcharge
